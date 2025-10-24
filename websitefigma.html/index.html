@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>NUVUE</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <style>
+    body {
+      margin: 0;
+      font-family: "Poppins", sans-serif;
+      background-color: #567257;
+      color: #D9D8D5;
+    }
+
+    header {
+      background-color: transparent;
+      padding: 25px 80px;
+      border-bottom: 2px solid #6c856c;
+    }
+    .nav-container {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+    .logo {
+      font-weight: 800;
+      font-size: 20px;
+      color: #f1f1e6;
+      letter-spacing: 1px;
+    }
+    nav ul {
+      list-style: none;
+      display: flex;
+      gap: 35px;
+      margin: 0;
+      padding: 0;
+    }
+
+    nav ul li a {
+      color: #D9D8D5;
+      font-size: 13px;
+      text-transform: lowercase;
+      transition: 0.3s;
+      text-decoration: none;
+    }
+
+    nav ul li a:hover {
+      color: #fff;
+    }
+    nav ul li a.active {
+      font-weight: 600;
+      color: #D9D8D5;
+    }
+    .girl {
+      display: flex;
+      flex-wrap: wrap;
+      padding: 50px 20px;
+      align-items: center;
+      justify-content: space-around;
+    }
+    .girl-text {
+      max-width: 500px;
+    }
+    .girl h2 {
+      font-size: 4.5em;
+      margin-bottom: 20px;
+      font-weight: bold;
+    }
+    .girl p {
+      margin-bottom: 20px;
+    }
+    #readMoreBtn {
+      padding: 10px 20px;
+      background-color: #ACAB9E;
+      color: #D9D8D5;
+      border: none;
+      cursor: pointer;
+      font-weight: bold;
+    }
+    #readMoreBtn:hover {
+      background-color: #ACAB9E;
+    }
+    .girl-image img {
+      max-width: 500px;
+      width: 150%;
+      border-radius: 10px;
+    }
+
+    .top-reads {
+      max-width: 800px;
+      margin: 50px auto;
+      padding: 0 20px;
+      text-align: center;
+    }
+    .top-reads h3 {
+      font-size: 2em;
+      margin-bottom: 30px;
+    }
+    .reads-list {
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+    }
+    .read-item {
+      background-color: #788F79;
+      padding: 30px;
+      border-radius: 8px;
+      text-align: left;
+      display: flex; 
+      justify-content: space-between; 
+      align-items: center; 
+    }
+    .read-item h4 {
+      margin: 0 0 10px 0;
+      font-weight: bold;
+      font-size: 1.5em;
+    }
+    .read-item p {
+      font-style: italic;
+      margin: 5px 0 0;
+    }
+
+    .digital-image img {
+      width: 60px; 
+      height: 60px; 
+      border-radius: 10px; 
+      object-fit: cover; 
+      margin-left: 20px;
+
+    }
+
+    footer {
+      background-color: #ACAB9E;
+      color: #D9D8D5;
+      padding: 50px 20px;
+    }
+
+    .footer-container {
+      max-width: 1100px;
+      margin: auto;
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      flex-wrap: wrap;
+    }
+
+    .footer-left {
+      flex: 1;
+      min-width: 250px;
+    }
+
+    .footer-left h2 {
+      font-size: 22px;
+      font-weight: 800;
+      color: #D9D8D5;
+      margin-bottom: 10px;
+    }
+
+    .footer-left p {
+      color: #D9D8D5;
+      font-size: 13px;
+      line-height: 1.6;
+    }
+
+    .footer-social {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 40px;
+      flex: 1;
+      margin: 30px 0;
+    }
+
+    .footer-social a {
+      color: #767676;
+      text-decoration: none;
+      font-size: 22px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      transition: color 0.3s ease;
+    }
+
+    .footer-social a:hover {
+      color: #D9D8D5;
+    }
+
+    .footer-social span {
+      font-size: 12px;
+      margin-top: 5px;
+      color: #D9D8D5;
+    }
+
+    .footer-links {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-end;
+      gap: 10px;
+      flex: 1;
+      min-width: 120px;
+    }
+
+    .footer-links a {
+      color: #D9D8D5;
+      text-decoration: none;
+      font-size: 13px;
+      letter-spacing: 0.5px;
+    }
+
+    .footer-links a:hover {
+      color: #D9D8D5;
+    }
+
+    hr {
+      border: none;
+      border-top: 1px solid #D9D8D5;
+      margin: 30px 0;
+    }
+
+    .footer-bottom {
+      text-align: center;
+      font-size: 12px;
+      color: #D9D8D5;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="nav-container">
+      <h1 class="logo">NUVUE</h1>
+      <nav>
+        <ul>
+          <li><a href="index.html" class="active">home</a></li>
+          <li><a href="about.html">about</a></li>
+          <li><a href="login.html">log in/sign up</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <section class="girl">
+    <div class="girl-text">
+      <h2>Your Space To Reflect And Rise.</h2>
+      <p>This is a space built on trust — where your thoughts are safe, your voice is valued, and your growth is your own. Here, reflection leads to rise, and every story is treated with care.</p>
+      <button id="readMoreBtn">Read More</button>
+    </div>
+    <div class="girl-image">
+      <img src="girl.png" alt="Girl reading" />
+    </div>
+  </section>
+  <hr>
+  <section class="top-reads">
+    <h3>Top Reads</h3>
+    <div class="reads-list">
+      <div class="read-item">
+        <h4>The quiet moments are the loudest.</h4>
+        <p>by Eliza Fearnford</p>
+        <div class="digital-image">
+      <img src="free.jpg" alt="free" />
+    </div>
+      </div>
+      <div class="read-item">
+        <h4>What I learned when I finally slowed down.</h4>
+        <p>by Iris Denholm</p>
+        <div class="digital-image">
+      <img src="float.jpg" alt="floating girl" />
+    </div>
+      </div>
+      <div class="read-item">
+        <h4>Healing isn't always beautiful, but it's honest.</h4>
+        <p>by Alli</p>
+        <div class="digital-image">
+      <img src="plant.jpg " alt="plant on her" />
+    </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="footer-container">
+      <div class="footer-left">
+        <h2>NUVUE</h2>
+        <p>Nuvue is a calm space for reflection, stories, and self-growth — where every thought offers a new view.</p>
+      </div>
+
+      <div class="footer-social">
+        <a href="https://www.facebook.com/ashleyjane.aralan/"><i class="fab fa-facebook-f"></i><span>Facebook</span></a>
+        <a href="https://www.instagram.com/jaeeksks/?hl=en"><i class="fab fa-instagram"></i><span>Instagram</span></a>
+        <a href="#"><i class="fab fa-twitter"></i><span>Twitter</span></a>
+        <a href="https://www.youtube.com/@izzylsam3391"><i class="fab fa-youtube"></i><span>YouTube</span></a>
+      </div>
+
+      <div class="footer-links">
+        <a href="index.html">HOME</a>
+        <a href="about.html">ABOUT</a>
+        <a href="#">SUPPORT</a>
+        <a href="#">FAQ</a>
+      </div>
+    </div>
+
+    <hr>
+
+    <div class="footer-bottom">
+      © 2025 NUVUE All rights reserved.
+    </div>
+  </footer>
+
+</body>
+</html>

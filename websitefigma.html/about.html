@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NUVUE</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <style>
+    /* GLOBAL STYLES */
+    body {
+      margin: 0;
+      font-family: "Poppins", sans-serif;
+      background-color: #567257;
+      color: #D9D8D5;
+      line-height: 1.7;
+    }
+
+    a {
+      text-decoration: none;
+    }
+
+    h1, h2, h3 {
+      font-weight: 800;
+      margin-bottom: 15px;
+    }
+
+    p {
+      font-size: 14px;
+      max-width: 900px;
+    }
+
+    header {
+      background-color: #567257;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 25px 80px;
+      border-bottom: 2px solid #6c856c;
+    }
+
+    .logo {
+      font-weight: 800;
+      font-size: 20px;
+      color: #D9D8D5;
+      letter-spacing: 1px;
+    }
+
+    nav ul {
+      list-style: none;
+      display: flex;
+      gap: 35px;
+      margin: 0;
+      padding: 0;
+    }
+
+    nav ul li a {
+      color: #D9D8D5;
+      font-size: 13px;
+      text-transform: lowercase;
+      transition: 0.3s;
+    }
+
+    nav ul li a:hover {
+      color: #fff;
+    }
+
+    nav ul li a.active {
+      font-weight: 600;
+      color: #D9D8D5;
+    }
+
+    .about-section {
+      max-width: 900px;
+      margin: 0 auto;
+      padding: 80px 20px 40px 20px;
+      color: #D9D8D5;
+    }
+
+    .about-section h2 {
+      font-size: 50px;
+      text-transform: uppercase;
+      margin-bottom: 10px;
+    }
+
+    .about-section p {
+      margin-bottom: 25px;
+    }
+
+    .helps-section {
+      max-width: 900px;
+      margin: 0 auto;
+      padding: 40px 20px 60px 20px;
+      color: #D9D8D5;
+    }
+
+    .helps-section h2 {
+      font-size: 50px;
+      text-transform: uppercase;
+      margin-bottom: 10px;
+    }
+
+    .helps-section p {
+      margin-bottom: 25px;
+    }
+
+    .connect-section {
+      text-align: center;
+      padding: 60px 20px;
+      color: #D9D8D5;
+    }
+
+    .connect-section h3 {
+      font-size: 22px;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+      margin-bottom: 30px;
+    }
+
+    .social-links {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 60px;
+      margin-top: 20px;
+    }
+
+    .social-links a {
+      color: #D9D8D5;
+      text-decoration: none;
+      font-size: 24px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      transition: color 0.3s ease;
+    }
+
+    .social-links a:hover {
+      color: #fff;
+    }
+
+    .social-links span {
+      font-size: 13px;
+      margin-top: 5px;
+      color: #D9D8D5;
+    }
+
+    footer {
+      background-color: #ACAB9E;
+      color: #D9D8D5;
+      padding: 50px 20px;
+    }
+
+    .footer-container {
+      max-width: 1100px;
+      margin: auto;
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      flex-wrap: wrap;
+    }
+
+    .footer-left {
+      flex: 1;
+      min-width: 250px;
+    }
+
+    .footer-left h2 {
+      font-size: 22px;
+      font-weight: 800;
+      color: #D9D8D5;
+      margin-bottom: 10px;
+    }
+
+    .footer-left p {
+      color: #D9D8D5;
+      font-size: 13px;
+      line-height: 1.6;
+    }
+
+    .footer-social {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 40px;
+      flex: 1;
+      margin: 30px 0;
+    }
+
+    .footer-social a {
+      color: #767676;
+      text-decoration: none;
+      font-size: 22px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      transition: color 0.3s ease;
+    }
+
+    .footer-social a:hover {
+      color: #D9D8D5;
+    }
+
+    .footer-social span {
+      font-size: 12px;
+      margin-top: 5px;
+      color: #D9D8D5;
+    }
+
+    .footer-links {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-end;
+      gap: 10px;
+      flex: 1;
+      min-width: 120px;
+    }
+
+    .footer-links a {
+      color: #D9D8D5;
+      text-decoration: none;
+      font-size: 13px;
+      letter-spacing: 0.5px;
+    }
+
+    .footer-links a:hover {
+      color: #D9D8D5;
+    }
+
+    hr {
+      border: none;
+      border-top: 1px solid #D9D8D5;
+      margin: 30px 0;
+    }
+
+    .footer-bottom {
+      text-align: center;
+      font-size: 12px;
+      color: #D9D8D5;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="logo">NUVUE</div>
+    <nav>
+      <ul>
+        <li><a href="index.html">home</a></li>
+        <li><a href="about.html" class="active">about</a></li>
+        <li><a href="login.html">log in/sign up</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section class="about-section">
+    <h2>ABOUT US</h2>
+    <p>Nuvue is a space for thoughtful reflection, honest stories, and personal growth.</p>
+    <p>We believe in slowing down to think deeply, write freely, and connect with what matters. Whether you're here to read, share, or simply pause, Nuvue offers a quiet corner of the internet to build on trust, intention, and the belief that every perspective holds value. This is your space to reflect, and rise.</p>
+  </section>
+
+  <section class="helps-section">
+    <h2>HOW NUVUE HELPS</h2>
+    <p>Nuvue is designed to support personal growth, creative expression, and mindful connection.</p>
+    <p>By offering a calm and distraction-free space, Nuvue allows you to focus on what really matters — your thoughts, your words, and your story. Whether you're working through something personal, capturing insights from everyday life, or simply reflecting, Nuvue helps you process your experiences with clarity and intention.</p>
+    <p>For readers, Nuvue offers a curated flow of real stories and reflections that inspire, comfort, and challenge. For writers, it’s a safe, trusted place to express yourself without pressure, algorithms, or noise — just honest writing, seen and valued.</p>
+    <p>In a world that rarely pauses, Nuvue helps you slow down, look inward, and grow — one thought at a time.</p>
+  </section>
+
+  <!-- CONNECT WITH US -->
+  <section class="connect-section">
+    <h3>CONNECT WITH US THROUGH</h3>
+    <div class="social-links">
+      <a href="https://www.facebook.com/ashleyjane.aralan"><i class="fab fa-facebook-f"></i><span>Facebook</span></a>
+      <a href="https://www.instagram.com/jaeeksks/?hl=en"><i class="fab fa-instagram"></i><span>Instagram</span></a>
+      <a href="#"><i class="fab fa-twitter"></i><span>Twitter</span></a>
+      <a href="https://www.youtube.com/@izzylsam3391"><i class="fab fa-youtube"></i><span>YouTube</span></a>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-container">
+      <div class="footer-left">
+        <h2>NUVUE</h2>
+        <p>Nuvue is a calm space for reflection, stories, and self-growth — where every thought offers a new view.</p>
+      </div>
+
+      <div class="footer-social">
+        <a href="https://www.facebook.com/ashleyjane.aralan"><i class="fab fa-facebook-f"></i><span>Facebook</span></a>
+        <a href="https://www.instagram.com/jaeeksks/?hl=en"><i class="fab fa-instagram"></i><span>Instagram</span></a>
+        <a href="#"><i class="fab fa-twitter"></i><span>Twitter</span></a>
+        <a href="https://www.youtube.com/@izzylsam3391"><i class="fab fa-youtube"></i><span>YouTube</span></a>
+      </div>
+
+      <div class="footer-links">
+        <a href="index.html">HOME</a>
+        <a href="about.html">ABOUT</a>
+        <a href="#">SUPPORT</a>
+        <a href="#">FAQ</a>
+      </div>
+    </div>
+
+    <hr>
+
+    <div class="footer-bottom">
+      © 2025 NUVUE All rights reserved.
+    </div>
+  </footer>
+
+</body>
+</html>

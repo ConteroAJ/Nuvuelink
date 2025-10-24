@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NUVUE | Log In</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Poppins', sans-serif;
+      background-color: #C6D6C2;
+      color: #3B513D;
+      overflow-x: hidden;
+    }
+
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 25px 80px;
+      background-color: transparent;
+    }
+
+    .logo {
+      font-weight: 800;
+      font-size: 20px;
+      color: #F1F1E6;
+      background: none;
+      text-shadow: 3px 3px 8px rgba(0, 0, 0, 0.25);
+      letter-spacing: 1px;
+    }
+
+    nav ul {
+      list-style: none;
+      display: flex;
+      gap: 35px;
+    }
+
+    nav ul li a {
+      text-decoration: none;
+      color: #7C8D7A;
+      font-size: 13px;
+      text-transform: lowercase;
+      transition: color 0.3s;
+    }
+
+    nav ul li a:hover {
+      color: #3B513D;
+    }
+
+    nav ul li a.active {
+      font-weight: 600;
+      color: #3B513D;
+    }
+
+    .login-container {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      min-height: 80vh;
+      text-align: center;
+      position: relative;
+      z-index: 2;
+      padding: 20px;
+    }
+
+    .login-container h1 {
+      font-size: 28px;
+      font-weight: 700;
+      margin-bottom: 8px;
+    }
+
+    .login-container h2 {
+      font-size: 28px;
+      font-weight: 700;
+      margin-bottom: 40px;
+    }
+
+    .login-box {
+      background: transparent;
+      width: 350px;
+      text-align: left;
+    }
+
+    label {
+      font-size: 13px;
+      display: block;
+      margin-bottom: 6px;
+    }
+
+    input {
+      width: 100%;
+      padding: 10px;
+      border: none;
+      border-radius: 10px;
+      background-color: #627A63;
+      color: white;
+      outline: none;
+      margin-bottom: 18px;
+    }
+
+    input::placeholder {
+      color: #C9D6C8;
+    }
+
+    .or {
+      text-align: center;
+      font-size: 12px;
+      margin: 10px 0;
+    }
+
+    .social-btn {
+      width: 100%;
+      padding: 10px;
+      border: none;
+      border-radius: 10px;
+      font-weight: 600;
+      margin-bottom: 15px;
+      cursor: pointer;
+      color: white;
+      background-color: #627A63;
+    }
+
+    .login-btn {
+      width: 120px;
+      padding: 10px;
+      background-color: #627A63;
+      color: white;
+      border: none;
+      border-radius: 10px;
+      font-weight: 600;
+      margin: 20px auto 10px;
+      display: block;
+      cursor: pointer;
+    }
+
+    .login-btn:hover {
+      background-color: #546B55;
+    }
+
+    .signup {
+      text-align: center;
+      font-size: 12px;
+      margin-top: 10px;
+    }
+
+    .signup a {
+      color: #3B513D;
+      font-weight: 500;
+      text-decoration: none;
+    }
+
+    .circle {
+      position: absolute;
+      border-radius: 50%;
+      background: rgba(80, 110, 85, 0.4);
+      z-index: 0;
+    }
+
+    .circle1 {
+      width: 350px;
+      height: 350px;
+      top: -100px;
+      left: -100px;
+      background: rgba(80, 110, 85, 0.5);
+    }
+
+    .circle2 {
+      width: 500px;
+      height: 500px;
+      bottom: -150px;
+      right: -150px;
+      background: rgba(80, 110, 85, 0.25);
+    }
+  </style>
+</head>
+<body>
+  <div class="circle circle1"></div>
+  <div class="circle circle2"></div>
+  <header>
+    <div class="logo">NUVUE</div>
+    <nav>
+      <ul>
+        <li><a href="index.html">home</a></li>
+        <li><a href="about.html">about</a></li>
+        <li><a href="login.html" class="active">log in/sign up</a></li>
+      </ul>
+    </nav>
+  </header>
+  <section class="login-container">
+    <h1>WELCOME TO NUVUE</h1>
+    <h2>WHERE YOU CAN SLOW DOWN AND SIMPLY BE.</h2>
+
+    <div class="login-box">
+      <form action="login.php" method="POST">
+        <label>Email</label>
+        <input type="email" name="email" placeholder="Enter your email" required>
+
+        <label>Password</label>
+        <input type="password" name="password" placeholder="Enter your password" required>
+
+        <div class="or">Or</div>
+
+        <button class="social-btn">Continue with Google</button>
+        <button class="social-btn">Continue with Facebook</button>
+
+        <button type="submit" class="login-btn">Log in</button>
+
+        <div class="signup">
+          New here? <a href="signup.html">Sign up to get started</a>
+        </div>
+      </form>
+    </div>
+  </section>
+
+</body>
+</html>
